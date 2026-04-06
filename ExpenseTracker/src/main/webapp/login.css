@@ -1,0 +1,36 @@
+
+body{
+	height:100%;
+	margin:0;
+	overflow:hidden;
+}
+
+.parent {
+	height: 100vh;
+	position: relative;
+	display: flex;
+	align-items: center;
+}
+
+.circle {
+	width: 600px;
+	height: 600px;
+	background: #476ef7;
+	border-radius: 50%;
+	position: absolute;
+	right: -250px;
+	top: -150px;
+	z-index: -1;
+}
+
+h2 {
+	font-weight: bold;
+}
+
+form {
+	max-width: 400px;
+}
+
+.link {
+	text-decoration: none;
+}
